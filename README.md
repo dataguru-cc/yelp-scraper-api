@@ -8,7 +8,7 @@ Scrape Yelp with a JSON API. This repo has working Python examples for DataGuru'
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Yelp Business Search](#yelp-business-search) | Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results. | $0.014 | [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/) |
+| [Yelp Business Search](#yelp-business-search) | Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results. | $0.012 | [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/) |
 | [Yelp Reviews & Owner Replies](#yelp-reviews-owner-replies) | Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, and business owner replies. | $0.005 | [https://dataguru.cc/apis/yelp-reviews/](https://dataguru.cc/apis/yelp-reviews/) |
 | [Yelp Business & Restaurant Details](#yelp-business-restaurant-details) | Extract full Yelp business details including address, coordinates, phone, website, menu link, hours, categories, price range, amenities, and photos. | $0.0015 | [https://dataguru.cc/apis/yelp-details/](https://dataguru.cc/apis/yelp-details/) |
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
-- Price: $0.014 per successful request ($14.00 per 1,000)
+- Price: $0.012 per successful request ($12.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yelp-search/
 - Documentation: https://dataguru.cc/documentation/yelp-search/

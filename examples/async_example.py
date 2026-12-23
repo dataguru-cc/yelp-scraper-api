@@ -1,7 +1,7 @@
 """Yelp scraper API: asyncio + httpx example.
 
 Runs DataGuru's Yelp APIs and prints the JSON they return:
-  - Yelp Business Search: $0.014 per successful request ($14.00 per 1,000)
+  - Yelp Business Search: $0.012 per successful request ($12.00 per 1,000)
   - Yelp Reviews & Owner Replies: $0.005 per successful request ($5.00 per 1,000)
   - Yelp Business & Restaurant Details: $0.0015 per successful request ($1.50 per 1,000)
 
