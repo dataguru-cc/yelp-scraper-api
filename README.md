@@ -2,15 +2,15 @@
 
 Scrape Yelp with a JSON API. This repo has working Python examples for DataGuru's Yelp scraper APIs: Yelp Business Search, Yelp Reviews & Owner Replies and Yelp Business & Restaurant Details.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0015 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0018 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Yelp APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Yelp Business Search](#yelp-business-search) | Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results. | $0.012 | [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/) |
-| [Yelp Reviews & Owner Replies](#yelp-reviews-owner-replies) | Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, and business owner replies. | $0.005 | [https://dataguru.cc/apis/yelp-reviews/](https://dataguru.cc/apis/yelp-reviews/) |
-| [Yelp Business & Restaurant Details](#yelp-business-restaurant-details) | Extract full Yelp business details including address, coordinates, phone, website, menu link, hours, categories, price range, amenities, and photos. | $0.0015 | [https://dataguru.cc/apis/yelp-details/](https://dataguru.cc/apis/yelp-details/) |
+| [Yelp Business Search](#yelp-business-search) | Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results. | $0.0018 | [https://dataguru.cc/apis/yelp-search/](https://dataguru.cc/apis/yelp-search/) |
+| [Yelp Reviews & Owner Replies](#yelp-reviews-owner-replies) | Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, and business owner replies. | $0.0038 | [https://dataguru.cc/apis/yelp-reviews/](https://dataguru.cc/apis/yelp-reviews/) |
+| [Yelp Business & Restaurant Details](#yelp-business-restaurant-details) | Extract full Yelp business details including address, coordinates, phone, website, menu link, hours, categories, price range, amenities, and photos. | $0.002 | [https://dataguru.cc/apis/yelp-details/](https://dataguru.cc/apis/yelp-details/) |
 
 ## Quick start
 
@@ -45,7 +45,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Search local businesses and restaurants on Yelp by keyword and location, extracting names, ratings, review counts, price tiers, categories, status, snippets and photos from the first page of results.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/search`
-- Price: $0.012 per successful request ($12.00 per 1,000)
+- Price: $0.0018 per successful request ($1.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yelp-search/
 - Documentation: https://dataguru.cc/documentation/yelp-search/
@@ -152,7 +152,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract Yelp user reviews, ratings, dates, reviewer stats, review highlights, and business owner replies.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/reviews`
-- Price: $0.005 per successful request ($5.00 per 1,000)
+- Price: $0.0038 per successful request ($3.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yelp-reviews/
 - Documentation: https://dataguru.cc/documentation/yelp-reviews/
@@ -291,7 +291,7 @@ Values are type placeholders from the API's published schema, not real data.
 Extract full Yelp business details including address, coordinates, phone, website, menu link, hours, categories, price range, amenities, and photos.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/yelp/details`
-- Price: $0.0015 per successful request ($1.50 per 1,000)
+- Price: $0.002 per successful request ($2.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/yelp-details/
 - Documentation: https://dataguru.cc/documentation/yelp-details/

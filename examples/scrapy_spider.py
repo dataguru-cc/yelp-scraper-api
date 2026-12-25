@@ -1,9 +1,9 @@
 """Yelp scraper API: Scrapy spider example.
 
 Runs DataGuru's Yelp APIs and prints the JSON they return:
-  - Yelp Business Search: $0.012 per successful request ($12.00 per 1,000)
-  - Yelp Reviews & Owner Replies: $0.005 per successful request ($5.00 per 1,000)
-  - Yelp Business & Restaurant Details: $0.0015 per successful request ($1.50 per 1,000)
+  - Yelp Business Search: $0.0018 per successful request ($1.80 per 1,000)
+  - Yelp Reviews & Owner Replies: $0.0038 per successful request ($3.80 per 1,000)
+  - Yelp Business & Restaurant Details: $0.002 per successful request ($2.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt
